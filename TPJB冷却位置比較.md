@@ -23,9 +23,7 @@ Trailing Edge Cooling
 
 単に表面積を増やすのではなく、高温領域から冷却面までの熱抵抗を小さくできる点が重要です。
 
-Waukesha Bearings
-
-+1
+Waukesha Bearings+1
 
 実験的な裏付けもあります。Hagemannらの2019年の研究では、パッド出口側の対流熱伝達が最高パッド金属温度に大きく影響することを、CFD・熱弾性流体潤滑解析・実験によって示しています。
 
@@ -130,9 +128,7 @@ Waukesha Bearings
 
 一般的な衝突噴流の研究では、垂直噴射は衝突点近傍の高い熱伝達率を得るのに有利です。一方、斜め噴射では高熱伝達領域が移動し、非対称な分布になることが報告されています。
 
-IIETA
-
-+1
+IIETA+1
 
 ただし、TPJBの場合は、単純な平板への噴流と異なります。
 
@@ -494,9 +490,7 @@ $$\Delta T_{\max}^{\mathrm{groove}} \quad \text{vs.}\quad \Delta T_{\max}^{\math
 
 また、ご質問の冷却方法については、外部から冷却水や追加の冷却油を溝に供給したわけではありません。溝によって油膜内部の流れを変化させ、追加冷却なしで最高温度を低減しています。
 
-MDPI
-
-+1
+MDPI+1
 
 ## 1. Eddy Groovesとは？
 
@@ -1342,9 +1336,7 @@ Mibaの実験結果そのものを定量的に再現できるかは、依然と�
 
 FluentにはTransition SSTを含む複数の遷移モデルがあり、LESやハイブリッドRANS–LESも利用できます。STAR-CCM+もRANSからDES・LES、共役熱伝達まで幅広く対応します。OpenFOAMにもこれらの主要な解析手法はありますが、組み合わせるソルバや物理モデルの整備に手間がかかる場合があります。
 
-Ansys Help
-
-+2
+Ansys Help+2
 
 特に、市販CFDを使う利点は、通常の三次元CFD解析で必要な機能を、自分でソルバ開発せずに試せることです。
 
@@ -1404,9 +1396,7 @@ CADからメッシュ作成、解析、ポスト処理、パラメータスタ�
 
 公式資料では、設計探索の自動化に加え、2024年のバージョンからGammaおよびGamma–Reθ遷移モデルのソース項をユーザーが変更できる仕組みも追加されています。
 
-Simcenter
-
-+1
+Simcenter+1
 
 Eddy Groovesの流動遷移モデルを調整する場合にも、こうした機能は役立つ可能性があります。
 
@@ -1569,9 +1559,7 @@ OpenFOAM：市販CFDで検証した物理モデルを、自作の最適化プロ
 
 実際、OpenFOAMをAIエージェントで操作する研究も進んでいます。2026年の Foam-Agent や、OpenFOAMのケース生成・実行をAIで自動化する研究では、設定ファイルの生成、メッシュ作成、計算実行、エラー修正、結果処理までを対象としています。
 
-ScienceDirect
-
-+1
+ScienceDirect+1
 
 AIエージェントが担当する作業を分類すると、次のようになります。
 
@@ -1681,9 +1669,7 @@ pytest + ParaView + 自動評価
 
 また、OpenFOAMはWSL上で利用できるので、Dockerが使えない会社PCでもLinux環境が許可されていれば導入できます。商用の社内利用自体はGPLで認められていますが、改変ソルバを社外へ配布する場合はライセンス上の義務を確認する必要があります。
 
-OpenFOAM
-
-+1
+OpenFOAM+1
 
 ## 5. 改めて、市販CFDとOpenFOAMのどちらを推奨するか
 
@@ -2164,9 +2150,7 @@ OpenFOAM標準のキャビテーションモデルと、現在Firedrakeで実装
 
 OpenFOAMのOpenCFD版v2606には、`interPhaseChangeFoam`と、Schnerr–Sauer、Kunz、Merkleなどの相変化モデルが用意されています。
 
-OpenFOAM API
-
-+1
+OpenFOAM API+1
 
 例えばSchnerr–Sauerモデルでは、局所圧力が飽和蒸気圧を下回ると、液相から気相への相変化が進むように計算します。
 
@@ -2581,9 +2565,7 @@ TEqn.solve();
 
 既存のCFDソルバを選び、流体の物性・初期条件・境界条件・メッシュ・離散化手法を設定して実行するのが標準的な利用方法です。
 
-OpenFOAM Documentation
-
-+1
+OpenFOAM Documentation+1
 
 ## 2. 今回使用する標準ソルバ
 
@@ -2598,9 +2580,7 @@ OpenFOAMには、流体の熱輸送と固体熱伝導を連成する CHT（Conju
 
 主にOpenCFD版のソルバ名で整理しています。Foundation版では名称・実行方法が異なる場合があります。
 
-OpenFOAM
-
-+2
+OpenFOAM: +2
 
 例えば、`chtMultiRegionFoam`であれば、
 
